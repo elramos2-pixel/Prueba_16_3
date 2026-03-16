@@ -4,7 +4,7 @@ public class EncontrarNumerosPares {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         
-        System.out.print("Ingresa el número inicial: ");
+        System.out.print("Intro número ");
         int inicio = scanner.nextInt();
         
         System.out.print("Ingresa el número final: ");
